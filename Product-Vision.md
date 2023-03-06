@@ -1,0 +1,1 @@
+https://gitlab.com/JosRodrigues/pinzelapp/-/wikis/uploads/46dce0474c8bf16e1e4b437b90ae2f03/The_Product_Vision_Board_final.pdf
